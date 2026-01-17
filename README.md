@@ -8,5 +8,5 @@ https://federicoboccaccio.wordpress.com/graphic-mod-interfaccia-migliorata-per-i
 [Ultima versione/Last version](https://github.com/FedericoBoccaccioPersonale/Speciali-Graphic-mod-Improved-interface-for-Age-of-Empires-II-Definitive-Edition-saves/releases/latest)
 
 # Informazioni
-🇮🇹 Su GitHub c' è il repository principale, su GitLab è presente il suo clone per backup. Puoi anche scaricare il programma da Itch.
+🇮🇹 Su GitHub c' è il repository principale, su GitLab è presente il suo clone per backup. Puoi anche scaricare il programma da Itch.\
 🇺🇸 The main repository is on GitHub, and its backup clone is on GitLab. You can also download the program from Itch.
